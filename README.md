@@ -1,12 +1,12 @@
 # A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles
 
-[![Palomar Verified (PALOMAR-2026-12-18-000166)](https://img.shields.io/badge/Palomar-Verified-2ea44f)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=1) [![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/actions/workflows/palomar-preflight.yml)
+[![Palomar Verified (PALOMAR-2026-12-18-000166)](https://img.shields.io/badge/Palomar-Verified-2ea44f)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=2) [![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/actions/workflows/palomar-preflight.yml)
 
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
-**Palomar Registry (Lean-verified):** [PALOMAR-2026-12-18-000166](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=1)  
+**Palomar Registry (Lean-verified):** [PALOMAR-2026-12-18-000166](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=2)  
 **Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.25033788](https://doi.org/10.5281/zenodo.25033788)  
 **Source Problem:** [arXiv:2007.12257](https://arxiv.org/abs/2007.12257)  
-**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md) · [Palomar Registry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=1)
+**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md) · [Palomar Registry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=2)
 
 ## Quick Idea (Overview)
 
@@ -57,7 +57,7 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
-| Palomar Registry | VERIFIED — independently re-checked and registered as [`PALOMAR-2026-12-18-000166`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=1). |
+| Palomar Registry | VERIFIED — independently re-checked and registered as [`PALOMAR-2026-12-18-000166`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=2). |
 | Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Quot.sound`, `Classical.choice`). |
 | Static anti-cheating scan | PASS (`files=13 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | Frozen specification digests | `Challenge.lean` `ba9c5eee3b856e75…`, `Defs.lean` `cdf86c6cd73adf43…` (full SHA-256 in [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md)). |

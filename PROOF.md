@@ -4,7 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb>
 - **Source problem:** arXiv:2007.12257
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25033788>
-- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-18-000166](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=1)
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-18-000166](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000166&version=2)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
